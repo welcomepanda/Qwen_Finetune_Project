@@ -77,19 +77,20 @@
 
 如果你也想在本地跑通该项目，请参考以下核心命令：
 
-**1. 启动 WebUI 界面进行可视化微调：**
+### 1. 启动 WebUI 界面进行可视化微调：
 ```bash
 conda activate lf_env
 export BNB_CUDA_VERSION=124
 CUDA_VISIBLE_DEVICES=1 llamafactory-cli webui
+```
 
-**2. 命令行直接加载 LoRA 权重进行对话测试：**
+### 2. 命令行直接加载 LoRA 权重进行对话测试：
 ```bash
 CUDA_VISIBLE_DEVICES=1 llamafactory-cli chat \
     --model_name_or_path /path/to/Qwen2.5-7B-Instruct \
     --adapter_name_or_path /path/to/saves/lora/train_xxx \
     --template qwen \
     --finetuning_type lora
-
+```
 ---
-##⭐如果这个项目的排坑记录对你有帮助，欢迎点个 Star！
+### ⭐如果这个项目的排坑记录对你有帮助，欢迎点个 Star！
